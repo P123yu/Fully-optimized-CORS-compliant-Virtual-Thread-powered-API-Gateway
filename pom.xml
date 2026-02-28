@@ -6,6 +6,7 @@
     <packaging>pom</packaging>
 
     <modules>
+        <module>api-gateway</module>
         <module>authentication-service</module>
         <module>Other</module>
     </modules>
